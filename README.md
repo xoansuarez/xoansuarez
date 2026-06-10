@@ -6,7 +6,11 @@ Estudiante de **Ingeniería Informática** en la Universidade da Coruña (FIC).
 
 ## 🛠️ Tecnologías
 
-**Lenguajes:** Python · Java · SQL · Elixir · Flutter/Dart
+**Lenguajes:** Java · Python · JavaScript · SQL · C · Dart
+
+**Backend:** Spring Boot · JPA/Hibernate · Maven
+
+**Frontend:** React · Redux · HTML/CSS · Flutter
 
 **Bases de datos:** PostgreSQL · Oracle · Firebase
 
