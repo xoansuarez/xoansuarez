@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Xoan 👋
 
-<!--
-**xoansuarez/xoansuarez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería Informática** en la Universidade da Coruña (FIC).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+
+**Lenguajes:** Python · Java · SQL · Elixir · Flutter/Dart
+
+**Bases de datos:** PostgreSQL · Oracle · Firebase
+
+**Herramientas:** Git · GitHub · Docker
+
+---
+
+## 🏆 Proyectos destacados
+
+### 🥉 HackUDC 2026 — 3.º puesto · Reto Denodo
+Herramienta de apoyo para la evaluación y concesión de becas MEC. Frontend desarrollado en **Flutter Web** integrado con el **Denodo AI SDK** y **Denodo Express** como capa de datos, con dos modos de consulta (rápido y razonamiento profundo) mediante modelos LLM de OpenAI. Incluye autenticación y persistencia con **Firebase**, conexión vía **MCP**, y generación y exportación de informes en PDF y correo electrónico.
+
+### HackUDC 2025 — Reto Denodo
+Primera participación en el hackathon como aproximación al sector. Desarrollo de un chatbot que combinaba la **Denodo Platform** con un LLM para responder consultas sobre datos.
